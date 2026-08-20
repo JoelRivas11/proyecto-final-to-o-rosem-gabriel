@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formulario de ingreso</title>
+    <link rel="stylesheet" href="formulario.css">
+ 
+</head>
+
+<body>
+
+    <h1>Formulario de ingreso a Áreas Naturales Protegidas</h1>
+
+    <h2>Complete el siguiente formulario para registrar su visita. </h2>
+
+
+    <form action="/enviar-datos" method="post">
+
+        <fieldset>
+
+            <legend>Información personal</legend>
+
+
+            <label for="nombre">Nombre completo:</label>
+
+            <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Tu nombre completo"
+                required
+            >
+
+            <br><br>
+
+
+            <label for="apellidos">Apellidos:</label>
+
+            <input
+                type="text"
+                id="apellidos"
+                name="apellidos"
+                placeholder="Tus apellidos"
+                required
+            >
+
+            <br><br>
+
+
+            <label for="correo">Correo electrónico:</label>
+
+            <input
+                type="email"
+                id="correo"
+                name="correo"
+                placeholder="usuario@dominio.com"
+                required
+ >
+
+            <br><br>
+
+
+            <label for="telefono">Teléfono:</label>
+
+            <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                placeholder="+503 0000-0000"
+            >
+
+            <br><br>
+
+
+            <label for="edad">Edad:</label>
+
+            <input
+                type="number"
+                id="edad"
+                name="edad"
+                min="1"
+                max="99"
+                step="1"
+                required
+            >
+
+            <br><br>
+
+
+            <label for="fecha">Fecha de nacimiento:</label>
+
+            <input
+                type="date"
+                id="fecha"
+                name="fecha"
+            >
+
+            <br><br>
+
+
+            <label for="pais">País de procedencia:</label>
+
+            <select name="pais" id="pais">
+
+                <option value="sv">El Salvador</option>
+
+                <option value="gt">Guatemala</option>
+
+                <option value="hn">Honduras</option>
+
+                <option value="mx">México</option>
+
+                <option value="otro">Otro</option>
+
+            </select>
+
+        </fieldset>
+
+
+        <br>
+
+
+        <fieldset>
+
+            <legend>Información de la visita</legend>
+
+
+            <label for="parque">
+                Área Natural Protegida que desea visitar:
+            </label>
+
+            <br><br>
+
+
+            <input
+                type="radio"
+                name="parque"
+                value="imposible"
+                required
+            >
+
+            Parque Nacional El Imposible
+
+            <br><br>
+
+
+            <input
+                type="radio"
+                name="parque"
+                value="montecristo"
+            >
+
+            Parque Nacional Montecristo
+
+            <br><br>
+
+
+            <input
+                type="radio"
+                name="parque"
+                value="boqueron"
+            >
+
+            Parque Nacional El Boquerón
+
+            <br><br>
+
+
+            <label for="fecha-visita">
+                Fecha de visita:
+            </label>
+
+            <input
+                type="date"
+                id="fecha-visita"
+                name="fecha-visita"
+                required
+            >
+
+            <br><br>
+
+
+            <label for="hora">
+                Hora aproximada de ingreso:
+            </label>
+
+            <input
+                type="time"
+                id="hora"
+                name="hora"
+                required
+            >
+
+            <br><br>
+
+
+            <label for="personas">
+                Número de personas:
+            </label>
+
+            <input
+                type="number"
+                id="personas"
+                name="personas"
+                min="1"
+                max="50"
+                value="1"
+            >
+
+            <br><br>
+
+
+            <label>Motivo de la visita:</label>
+
+            <br><br>
+
+
+            <input
+                type="checkbox"
+                name="motivo"
+                value="turismo"
+            >
+
+            Turismo
+
+            <br><br>
+
+
+            <input
+                type="checkbox"
+                name="motivo"
+                value="recreacion"
+            >
+
+            Recreación
+
+            <br><br>
+
+
+            <input
+                type="checkbox"
+                name="motivo"
+                value="investigacion"
+            >
+
+            Investigación
+
+            <br><br>
+
+
+            <input
+                type="checkbox"
+                name="motivo"
+                value="educacion"
+            >
+
+            Educación ambiental
+
+            <br><br>
+
+
+            <input
+                type="checkbox"
+                name="motivo"
+                value="fotografia"
+            >
+
+            Fotografía
+
+        </fieldset><br>
+
+
+        <fieldset>
+
+            <legend>Compromiso ambiental</legend>
+
+
+            <input
+                type="checkbox"
+                name="compromiso"
+                value="acepto"
+                required
+            >
+
+            Me comprometo a respetar la flora, fauna,
+            senderos y normas del Área Natural Protegida.
+
+            <br><br>
+
+
+            <input
+                type="checkbox"
+                name="basura"
+                value="acepto"
+            >
+
+            Me comprometo a no dejar basura en el área.
+
+            <br><br>
+
+
+            <input
+                type="checkbox"
+                name="naturaleza"
+                value="acepto"
+            >
+
+            Me comprometo a cuidar y proteger la biodiversidad.
+
+        </fieldset>
+
+
+        <br>
+
+
+        <input  type="submit" value="Enviar formulario">
+
+
+        <button type="reset">Limpiar formulario</button>
+
+
+    </form>
+
+
+</body>
+
+</html>

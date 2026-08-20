@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Áreas Naturales Protegidas</title>
+
+  <!-- Carga de íconos (Lucide Icons) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+
+    /* ESTILOS GENERALES */
+
+    *{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+      font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    }
+
+    body{
+      background-color:#071e1b;
+      color:#f1faee;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+    }
+
+    /* BARRA DE NAVEGACIÓN */
+
+    .nav-container{
+      position:fixed;
+      top:20px;
+      display:flex;
+      gap:8px;
+      background:rgba(10,45,40,.85);
+      backdrop-filter:blur(12px);
+      border:1px solid rgba(82,183,136,.25);
+      padding:8px 12px;
+      border-radius:99px;
+      box-shadow:0 20px 25px -5px rgba(0,0,0,.45);
+      z-index:1000;
+      font-family:'Times New Roman', Times, serif;
+    }
+
+    .nav-btn{
+      background:transparent;
+      border:none;
+      color:#a8dadc;
+      padding:10px 18px;
+      border-radius:99px;
+      cursor:pointer;
+      font-size:.95rem;
+      font-weight:500;
+      display:flex;
+      align-items:center;
+      gap:8px;
+      transition:.3s;
+      text-decoration:none;
+    }
+
+    .nav-btn:hover{
+      color:#ffffff;
+      background:rgba(82,183,136,.18);
+    }
+
+    .nav-btn.active{
+      background:#2d6a4f;
+      color:#ffffff;
+    }
+
+    .nav-btn.active:hover{
+      background:#40916c;
+    }
+
+    .nav-btn i{
+      width:18px;
+      height:18px;
+    }
+
+    /* MENÚ DESPLEGABLE */
+
+    .dropdown{
+      position:relative;
+    }
+
+    .dropdown-content{
+      display:none;
+      position:absolute;
+      top:55px;
+      left:0;
+      min-width:260px;
+      background:rgba(10,45,40,.97);
+      border:1px solid rgba(82,183,136,.2);
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 10px 25px rgba(0,0,0,.5);
+    }
+
+    .dropdown-content a{
+      display:block;
+      color:#f1faee;
+      text-decoration:none;
+      padding:14px;
+      transition:.3s;
+    }
+
+    .dropdown-content a:hover{
+      background:#2d6a4f;
+    }
+
+    .dropdown:hover .dropdown-content{
+      display:block;
+    }
+
+    /* CONTENIDO */
+
+    .content-section{
+      margin-top:130px;
+      width:80%;
+      max-width:900px;
+      text-align:center;
+      padding:30px;
+      background:rgba(10,45,40,.45);
+      border:1px solid rgba(82,183,136,.2);
+      border-radius:20px;
+      box-shadow:0 15px 30px rgba(0,0,0,.25);
+    }
+
+    h1{
+      margin-bottom:20px;
+      color:#95d5b2;
+    }
+
+    p{
+      color:#b7d8d6;
+      line-height:1.8;
+      text-align:justify;
+    }
+
+ </style>
+
+</head>
+
+<body>
+
+    </p>
+  <!-- BARRA DE NAVEGACIÓN --><br><br><br><br><br><br>
+   <h1> ¡Bienvenido/a! </h1>
+ <p>
+      En este momento conoceras 3 Áreas Naturales Protegidas de El Salvador.
+  <nav class="nav-container">
+    <a  class="nav-btn active">
+      <i data-lucide="home"></i>
+      <span>Inicio</span>
+    </a>
+
+      </div>
+
+    </div>
+     </a>
+      <a href="parqueelboqueron.html" class="nav-btn">
+     <i data-lucide="tree-pine"></i>
+      <span>Parque El Boqueron</span>
+    </a>
+     <a href="parque.html" class="nav-btn">
+     <i data-lucide="leaf"></i>
+      <span>Parque El Imposible</span>
+    </a>
+     <a href="montecristo.html" class="nav-btn">
+     <i data-lucide="sprout"></i>
+      <span>Parque El Montecristo</span>
+    </a>
+
+    <a href="audio2.html" class="nav-btn">
+      <i data-lucide="camera"></i>
+      <span>Fotografias</span>
+    </a>
+     <a href="video.html" class="nav-btn">
+      <i data-lucide="video"></i>
+      <span>Video</span>
+    </a>
+ <div class="dropdown"></div>
+ <a href="formulario.html" class="nav-btn">
+      <i data-lucide="clipboard-list"></i>
+      <span>Formulario</span>
+    </a>
+
+  </nav>
+  <!-- CONTENIDO -->
+  <main class="content-section">
+    
+    <h1 >Áreas Naturales Protegidas y la Biodiversidad de <h1>El Salvador</h1></h1>
+
+    <p>
+
+      Las Áreas Naturales Protegidas y la Biodiversidad de El Salvador son fundamentales para conservar la flora, la fauna y los ecosistemas del país. Estos espacios protegen especies en peligro de extinción, contribuyen al equilibrio ambiental y brindan importantes servicios ecosistémicos, como la recarga de mantos acuíferos y la prevención de desastres naturales. Además, promueven la investigación científica, la educación ambiental y el turismo ecológico, ayudando a preservar el patrimonio natural para las futuras generaciones.
+
+    </p>
+
+  </main>
+  </main>
+
+  <script>
+    /* Activa los íconos */
+    lucide.createIcons();
+
+  </script>
+
+</body>
+</html> 

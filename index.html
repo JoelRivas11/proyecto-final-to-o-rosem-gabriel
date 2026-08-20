@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bienvenido a Nuestro Sitio</title>
+
+  <style>
+
+    /* Estilos Generales */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #17132b 0%, #35205c 50%, #6d3b78 100%);
+      color: #ffffff;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+      transition: opacity 0.6s ease;
+    }
+
+    .container {
+      max-width: 600px;
+      padding: 2rem;
+      animation: fadeIn 1.2s ease-out;
+    }
+
+    /* Animación de Entrada */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Título */
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.8rem;
+      letter-spacing: 1px;
+      color: #fff7ff;
+      font-family: cursive;
+      text-shadow: 0 0 20px rgba(244, 180, 220, 0.5);
+    }
+
+    /* Texto */
+    p {
+      font-size: 1.1rem;
+      color: #f0dff0;
+      margin-bottom: 2.5rem;
+      line-height: 1.6;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
+                   'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    /* Loader */
+    .loader {
+      width: 50px;
+      height: 50px;
+      border: 4px solid rgba(255, 255, 255, 0.15);
+      border-top-color: #f4b4dc;
+      border-right-color: #c084fc;
+      border-radius: 50%;
+      margin: 0 auto 2rem auto;
+      animation: spin 1s linear infinite;
+      box-shadow: 0 0 25px rgba(192, 132, 252, 0.4);
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* Botón */
+    .btn-enter {
+      display: inline-block;
+      padding: 0.9rem 2.5rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #24142f;
+      background: linear-gradient(90deg, #f4b4dc, #c084fc);
+      border: none;
+      border-radius: 50px;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 10px 25px -5px rgba(244, 180, 220, 0.5);
+      transition: all 0.3s ease;
+    }
+
+    .btn-enter:hover {
+      background: linear-gradient(90deg, #fbcfe8, #d8b4fe);
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px -5px rgba(216, 180, 254, 0.65);
+    }
+
+    .btn-enter:active {
+      transform: translateY(0);
+    }
+
+    /* Transición de Salida */
+    body.fade-out {
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Cargador -->
+    <div class="loader"></div>
+
+    <h1> ¡Bienvenido/a! </h1>
+
+    <p>
+      Descubre 3 de las Áreas Naturales Protegidas de El Salvador.
+    </p>
+
+    <a href="boton.html" class="btn-enter" id="enterBtn">
+      Entrar al sitio
+    </a>
+
+  </div>
+
+  <script>
+
+    const enterBtn = document.getElementById("enterBtn");
+
+    enterBtn.addEventListener("click", function(e){
+
+      e.preventDefault();
+
+      const targetUrl = this.getAttribute("href");
+
+      document.body.classList.add("fade-out");
+
+      setTimeout(function(){
+
+        window.location.href = targetUrl;
+
+      },600);
+
+    });
+
+  </script>
+
+</body>
+</html>

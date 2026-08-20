@@ -1,0 +1,49 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    margin:20px;
+}
+
+h1{
+    text-align:center;
+    color:darkgreen;
+}
+
+p{
+    text-align:justify;
+}
+
+img{
+    border-radius:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:green;
+    color:white;
+    padding:12px;
+    border:1px solid black;
+}
+
+td{
+    border:1px solid black;
+    padding:12px;
+}
+
+tr:hover{
+    background:#d8f5d0;
+}
+
+a{
+    color:blue;
+    text-decoration:none;
+}
+
+a:hover{
+    color:red;
+}

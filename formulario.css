@@ -1,0 +1,59 @@
+/* Fondo general con verde claro tipo naturaleza */
+body {
+  background-color: #e8f5e9; /* verde claro */
+  font-family: Arial, sans-serif;
+  color: #1b5e20; /* verde oscuro para el texto */
+  padding: 20px;
+}
+
+/* Título del formulario */
+h1, h2 {
+  color: #2e7d32; /* verde */
+}
+
+
+
+/* Campos de texto */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select {
+  border: 1px solid #66bb6a;
+  border-radius: 6px;
+  padding: 8px;
+  background-color: #f1f8e9; /* verde muy claro */
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* Botón si tienes uno */
+button, input[type="submit"] {
+  background-color: #43a047; /* verde */
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover, input[type="submit"]:hover {
+  background-color: #2e7d32; /* verde más oscuro al pasar el mouse */
+}
+
+/* Fieldset y leyendas */
+fieldset {
+  border: 1px dashed #81c784;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+legend {
+  color: #1b5e20;
+  font-weight: bold;
+}
